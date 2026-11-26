@@ -13,3 +13,5 @@ import './upgrade-theme.css';
 import './theme-system.css';
 
 createRoot(document.getElementById('root')).render(<React.StrictMode><BrowserRouter><App /></BrowserRouter></React.StrictMode>);
+
+import './brand-optimization.css';

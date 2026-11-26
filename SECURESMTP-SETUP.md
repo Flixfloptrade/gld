@@ -1,4 +1,4 @@
-# SecureSMTP setup for Gold Investment
+# SecureSMTP setup for Saudvex
 
 This project sends verification, password-reset, and email-change confirmation messages through SecureSMTP's REST API relay. It uses Node's built-in `fetch`; no email SDK dependency is required.
 
@@ -8,7 +8,7 @@ In Render → your `gold-investment` service → Environment, set:
 
 - `SECURESMTP_API_KEY` = your current SecureSMTP site API key (starts with `qcs_live_`). Keep it secret and do not commit it.
 - `APP_BASE_URL` = `https://gold-investment.onrender.com`
-- `EMAIL_FROM_NAME` = `Gold Investment`
+- `EMAIL_FROM_NAME` = `Saudvex`
 - `EMAIL_REPLY_TO` = `lasisfantasen@hotmail.com`
 - `ADMIN_EMAIL` = `lasisfantasen@hotmail.com`
 
@@ -23,7 +23,7 @@ Put the private key only in your ignored local `.env`, and set `TEST_EMAIL` to a
 ```dotenv
 SECURESMTP_API_KEY=YOUR_PRIVATE_SECURESMTP_KEY
 APP_BASE_URL=https://gold-investment.onrender.com
-EMAIL_FROM_NAME=Gold Investment
+EMAIL_FROM_NAME=Saudvex
 EMAIL_REPLY_TO=lasisfantasen@hotmail.com
 TEST_EMAIL=your-inbox@example.com
 ```

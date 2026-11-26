@@ -1,4 +1,4 @@
-# Gold Investment — Project Blueprint
+# Saudvex — Project Blueprint
 
 **Product:** Global precious-metals marketplace preview  
 **Metals:** Physical gold and silver  
@@ -8,7 +8,7 @@
 
 ## 1. Product purpose
 
-Gold Investment is designed to let customers explore physical bullion, review USD spot-price references, create an account, choose delivery or vault storage, and move through a purchase workflow. Staff have a separately branded administration area for reviewing preview inventory, orders, customers, and audit events.
+Saudvex is designed to let customers explore physical bullion, review USD spot-price references, create an account, choose delivery or vault storage, and move through a purchase workflow. Staff have a separately branded administration area for reviewing preview inventory, orders, customers, and audit events.
 
 The current project is a functional preview of the storefront and server-side validation. Spot prices, catalog stock, fees, tax, identity checks, payment choices, custody, and fulfillment are not all connected to production providers. Nothing in this preview should be represented as an executed trade, confirmed ownership, or real vault balance.
 

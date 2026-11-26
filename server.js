@@ -563,7 +563,7 @@ const server = http.createServer(async (req, res) => {
         bankName: String(process.env.FUNDING_BANK_NAME || ''),
         accountName: String(process.env.FUNDING_BANK_ACCOUNT_NAME || ''),
         accountNumber: String(process.env.FUNDING_BANK_ACCOUNT_NUMBER || ''),
-        note: String(process.env.FUNDING_PAYMENT_NOTE || 'Use only verified payment instructions from Gold Investment support. Never transfer to an unverified account.')
+        note: String(process.env.FUNDING_PAYMENT_NOTE || 'Use only verified payment instructions from Saudvex support. Never transfer to an unverified account.')
       };
       return send(res, 200, { balanceCents: user.walletBalanceCents, transactions: [...user.walletTransactions].sort((a,b)=>String(b.createdAt).localeCompare(String(a.createdAt))), fxRate: fx?.rate || null, fxSource: fx?.source || null, localCurrency, localCurrencyName: currencyName(localCurrency), country: user.country || '', fundingInstructions, minimumMetalPurchaseCents: MINIMUM_PURCHASE_CENTS });
     }
@@ -1047,7 +1047,7 @@ async function startServer() {
     });
   }, 30_000);
   expiryTimer.unref();
-  server.listen(PORT, () => console.log(`Gold Investment preview running at http://localhost:${PORT}`));
+  server.listen(PORT, () => console.log(`Saudvex preview running at http://localhost:${PORT}`));
 }
 
 startServer().catch(error => {

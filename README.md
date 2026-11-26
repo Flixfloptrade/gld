@@ -1,4 +1,4 @@
-# Gold Investment React app
+# Saudvex React app
 
 A worldwide-facing React precious-metals marketplace with a Node.js API that validates quotes and preview orders on the server. Gold and silver are priced in USD. The app retrieves spot references from Gold API's public XAU/XAG endpoints and visibly falls back to labelled mock prices if the feed is unavailable. Signup, delivery-address collection and a vault-or-delivery checkout preference are available in the preview.
 

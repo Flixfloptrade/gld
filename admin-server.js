@@ -61,4 +61,4 @@ const server = http.createServer((req, res) => {
   res.end('Not found. Open /admin/login.');
 });
 
-server.listen(PORT, '0.0.0.0', () => console.log(`Gold Investment staff portal running at http://localhost:${PORT}/admin/login (API: ${BACKEND.origin})`));
+server.listen(PORT, '0.0.0.0', () => console.log(`Saudvex staff portal running at http://localhost:${PORT}/admin/login (API: ${BACKEND.origin})`));

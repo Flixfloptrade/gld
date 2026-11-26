@@ -1,5 +1,5 @@
 
-name: Deploy Gold Investment to GitHub Pages
+name: Deploy Saudvex to GitHub Pages
 
 on:
   push:

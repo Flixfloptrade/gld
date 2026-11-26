@@ -35,6 +35,6 @@ function askEmail() {
     } else lines.push(`${name}=${value}`);
   }
   fs.writeFileSync(envPath, lines.join('\n').replace(/\n+$/, '') + '\n', { mode: 0o600 });
-  fs.writeFileSync(credentialsPath, `Gold Investment admin login\nEmail: ${email}\nPassword: ${password}\n\nThis file contains a one-time generated admin password. Keep it private, store the password in a password manager, then delete this file.\n`, { mode: 0o600 });
+  fs.writeFileSync(credentialsPath, `Saudvex admin login\nEmail: ${email}\nPassword: ${password}\n\nThis file contains a one-time generated admin password. Keep it private, store the password in a password manager, then delete this file.\n`, { mode: 0o600 });
   console.log(`Admin credentials saved. Open ${credentialsPath} to read the generated password.`);
 })().catch(error => { console.error(error.message); process.exitCode = 1; });

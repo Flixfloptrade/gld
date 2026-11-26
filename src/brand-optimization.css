@@ -1,0 +1,106 @@
+/* Saudvex brand system + responsive type scale */
+:root {
+  --sv-font-body: "DM Sans", "Segoe UI", Arial, sans-serif;
+  --sv-font-display: "Playfair Display", Georgia, serif;
+  font-size: clamp(14px, calc(13.5px + .18vw), 16px);
+  text-size-adjust: 100%;
+  -webkit-text-size-adjust: 100%;
+}
+body, button, input, select, textarea {
+  font-family: var(--sv-font-body);
+}
+body {
+  font-size: 1rem;
+  line-height: 1.65;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+p, .route-lead, .orbit-lede, .hero-copy > p {
+  font-size: clamp(.875rem, calc(.84rem + .18vw), 1rem);
+  line-height: 1.75;
+}
+button, .button, input, select, textarea { font-size: max(13px, .875rem); }
+label, .form-label { font-size: max(12px, .8rem); }
+.brand, .account-brand, .admin-portal-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+  text-decoration: none;
+}
+.saudvex-logo {
+  display: block;
+  width: clamp(34px, 3.2vw, 46px);
+  height: clamp(34px, 3.2vw, 46px);
+  object-fit: contain;
+  flex: 0 0 auto;
+  filter: drop-shadow(0 3px 10px rgba(214,166,65,.18));
+}
+.brand-name {
+  display: inline-flex;
+  flex-direction: column;
+  justify-content: center;
+  color: var(--gi-text, #f3f5f7);
+  font-family: var(--sv-font-body);
+  font-size: clamp(12px, .9vw, 15px);
+  font-weight: 800;
+  letter-spacing: .16em;
+  line-height: 1.25;
+  white-space: nowrap;
+}
+.brand-name b { font-weight: 700; }
+.brand-name small {
+  margin-top: 4px;
+  font-size: 9px;
+  font-weight: 600;
+  letter-spacing: .13em;
+  opacity: .72;
+}
+.account-brand .saudvex-logo,
+.admin-portal-brand .saudvex-logo { width: 40px; height: 40px; }
+.react-footer .brand-name { color: #f3eee3; }
+.header nav { font-size: clamp(11px, .78vw, 13px); }
+.orbit-copy h1 {
+  font-size: clamp(2.5rem, 5.1vw, 4.75rem);
+  line-height: 1.06;
+  letter-spacing: -.045em;
+  text-wrap: balance;
+}
+.route-page h1, .account-main h1, .admin-portal h1 {
+  font-size: clamp(2rem, 3.7vw, 3.25rem);
+  line-height: 1.12;
+  text-wrap: balance;
+}
+.route-page h2, .account-main h2 {
+  font-size: clamp(1.45rem, 2.5vw, 2.1rem);
+  line-height: 1.2;
+  text-wrap: balance;
+}
+h1, h2, h3 { text-wrap: balance; }
+img, video { max-width: 100%; }
+button, a { -webkit-tap-highlight-color: transparent; }
+:focus-visible { outline: 2px solid var(--gi-gold, #e8bd69); outline-offset: 3px; }
+@media (max-width: 700px) {
+  body { font-size: 15px; line-height: 1.65; }
+  .header { min-height: 66px; height: auto; }
+  .brand-name { font-size: 12px; letter-spacing: .13em; }
+  .saudvex-logo { width: 34px; height: 34px; }
+  .account-brand .saudvex-logo { width: 34px; height: 34px; }
+  .orbit-copy h1 { font-size: clamp(2.35rem, 9vw, 3.45rem); line-height: 1.08; }
+  .orbit-lede, .route-lead, .hero-copy > p { font-size: 14px; line-height: 1.7; }
+  .route-page { padding-inline: clamp(16px, 5vw, 24px); }
+  .route-page h1 { font-size: clamp(1.9rem, 8vw, 2.55rem); }
+  .route-page h2 { font-size: clamp(1.4rem, 6vw, 1.85rem); }
+  .header nav { font-size: 12px; }
+  .button, .orbit-primary, .orbit-secondary { min-height: 44px; font-size: 13px; }
+  .footer-sitemap a { font-size: 12px; }
+}
+@media (max-width: 380px) {
+  .brand-name { font-size: 11px; letter-spacing: .1em; }
+  .header { padding-inline: 12px; }
+  .head-actions { gap: 5px; }
+  .orbit-copy h1 { font-size: clamp(2.15rem, 10vw, 2.55rem); }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
+}

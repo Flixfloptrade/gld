@@ -1,8 +1,8 @@
 {
-  "name": "gold-investment-marketplace",
+  "name": "saudvex",
   "version": "1.0.0",
   "private": true,
-  "description": "React precious-metals storefront with server-validated demo checkout",
+  "description": "Saudvex precious-metals marketplace with a React storefront and Node API.",
   "scripts": {
     "dev": "concurrently -k \"node server.js\" \"vite --host 0.0.0.0\"",
     "build": "vite build",

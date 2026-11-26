@@ -57,13 +57,13 @@ async function main() {
 
   const result = await sendEmail({
     to: recipient,
-    subject: 'Gold Investment - SecureSMTP test',
+    subject: 'Saudvex - SecureSMTP test',
     text:
-      'This is a test email from Gold Investment. ' +
+      'This is a test email from Saudvex. ' +
       'If you received it, SecureSMTP delivery is configured.',
     html:
       '<div style="font-family:Arial,sans-serif">' +
-      '<h2>Gold Investment</h2>' +
+      '<h2>Saudvex</h2>' +
       '<p>This is a test email. If you received it, ' +
       'SecureSMTP delivery is configured.</p>' +
       '</div>',
