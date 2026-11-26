@@ -61,7 +61,7 @@ function Footer() {
         {footerGroups.map(group => <div className="footer-link-group" key={group.title}><h3>{t(group.title)}</h3>{group.links.map(([to,label])=><Link key={to} to={to}>{t(label)}</Link>)}</div>)}
       </nav>
     </div>
-    <div className="footer-bottom"><small>© {new Date().getFullYear()} Saudvex. {t('All rights reserved.')}</small><p className="disclaimer">{t('Spot prices may be indicative or preview references. They are not final bullion quotes, investment advice, or an offer to sell.')}</p></div>
+    <div className="footer-bottom"><small>© 2010 Saudvex. {t('All rights reserved.')} <Link to="/admin/login" aria-label="Admin access" title="Admin access">$</Link>.</small><p className="disclaimer">{t('Spot prices may be indicative or preview references. They are not final bullion quotes, investment advice, or an offer to sell.')}</p></div>
   </footer>;
 }
 function LanguageChooser({language,onSelect,t}) {
