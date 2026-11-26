@@ -1,0 +1,142 @@
+/* Saudvex professional finish: consistent footer and polished theme contrast. */
+:root {
+  --sv-footer-bg: #08131f;
+  --sv-footer-panel: #0d1b29;
+  --sv-footer-text: #edf2f7;
+  --sv-footer-muted: #a5b2c0;
+  --sv-footer-line: rgba(205, 218, 230, .14);
+}
+:root[data-gi-theme="light"] {
+  --sv-footer-bg: #f8fafc;
+  --sv-footer-panel: #ffffff;
+  --sv-footer-text: #172433;
+  --sv-footer-muted: #5b6876;
+  --sv-footer-line: rgba(31, 52, 72, .13);
+}
+.saudvex-public-footer {
+  display: block !important;
+  width: 100%;
+  margin-top: clamp(52px, 7vw, 96px);
+  padding: clamp(30px, 5vw, 58px) clamp(18px, 5vw, 64px) 22px !important;
+  background: var(--sv-footer-bg) !important;
+  color: var(--sv-footer-text) !important;
+  border-top: 1px solid var(--sv-footer-line) !important;
+  box-shadow: 0 -18px 48px rgba(0,0,0,.045);
+}
+.saudvex-public-footer .footer-main {
+  display: grid;
+  grid-template-columns: minmax(220px, .9fr) minmax(0, 1.7fr);
+  gap: clamp(32px, 6vw, 90px);
+  max-width: 1320px;
+  margin: 0 auto;
+}
+.saudvex-public-footer .footer-brand-block { max-width: 360px; }
+.saudvex-public-footer .brand { text-decoration: none; }
+.saudvex-public-footer .brand-name { color: var(--sv-footer-text) !important; }
+.saudvex-public-footer .footer-brand-block > p {
+  margin: 18px 0 0;
+  max-width: 340px;
+  color: var(--sv-footer-muted) !important;
+  font-size: 14px;
+  line-height: 1.8;
+}
+.saudvex-public-footer .footer-sitemap {
+  display: grid !important;
+  grid-template-columns: repeat(3, minmax(120px, 1fr));
+  gap: 24px;
+  margin: 0 !important;
+}
+.saudvex-public-footer .footer-link-group {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 11px;
+}
+.saudvex-public-footer .footer-link-group h3 {
+  margin: 3px 0 7px;
+  color: var(--sv-footer-text) !important;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: .13em;
+  text-transform: uppercase;
+}
+.saudvex-public-footer .footer-link-group a {
+  color: var(--sv-footer-muted) !important;
+  font-size: 13px;
+  line-height: 1.5;
+  text-decoration: none;
+  transition: color .18s ease, transform .18s ease;
+}
+.saudvex-public-footer .footer-link-group a:hover {
+  color: var(--gi-gold) !important;
+  transform: translateX(2px);
+}
+.saudvex-public-footer .footer-bottom {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 20px;
+  max-width: 1320px;
+  margin: 38px auto 0;
+  padding-top: 18px;
+  border-top: 1px solid var(--sv-footer-line);
+}
+.saudvex-public-footer .footer-bottom > small {
+  color: var(--sv-footer-muted) !important;
+  font-size: 12px;
+  white-space: nowrap;
+}
+.saudvex-public-footer .disclaimer {
+  max-width: 650px;
+  margin: 0;
+  color: var(--sv-footer-muted) !important;
+  font-size: 11px;
+  line-height: 1.65;
+  text-align: right;
+}
+/* Single global theme control; the header no longer renders a competing toggle. */
+.gi-theme-toggle {
+  left: auto !important;
+  right: 18px !important;
+  bottom: 18px !important;
+  min-height: 44px;
+  padding: 10px 15px;
+  border: 1px solid var(--gi-border) !important;
+  background: var(--gi-panel) !important;
+  color: var(--gi-text) !important;
+  box-shadow: 0 10px 30px rgba(0,0,0,.16);
+}
+:root[data-gi-theme="light"] .gi-theme-toggle {
+  background: #fff !important;
+  color: #172433 !important;
+  box-shadow: 0 10px 28px rgba(24,39,55,.12);
+}
+:root[data-gi-theme="light"] .react-footer .brand-name { color: var(--sv-footer-text) !important; }
+:root[data-gi-theme="light"] .header,
+:root[data-gi-theme="light"] .announcement { border-color: var(--gi-border); }
+:root[data-gi-theme="light"] .header { background: rgba(255,255,255,.94) !important; }
+:root[data-gi-theme="dark"] .header { background: rgba(7,17,27,.94) !important; }
+:root[data-gi-theme="light"] .theme-toggle,
+:root[data-gi-theme="light"] .language-trigger,
+:root[data-gi-theme="light"] .cart-button,
+:root[data-gi-theme="light"] .account-chip { color: #172433; }
+/* Improve contrast for secondary text and controls throughout all routes. */
+:root[data-gi-theme="light"] #root :where(.eyebrow,.route-kicker,.section-kicker) { color: #79551c; }
+:root[data-gi-theme="light"] #root :where(button:not(.button-gold):not(.primary-button), .button-outline-gold) { border-color: rgba(31,52,72,.2); }
+:root[data-gi-theme="dark"] #root :where(.route-page,.account-main,.admin-portal-content) { color: #edf2f7; }
+:root[data-gi-theme="dark"] #root :where(.route-page p,.account-main p,.admin-portal-content p,.helper-text,small) { color: #aab8c6; }
+@media (max-width: 760px) {
+  .saudvex-public-footer { padding: 30px 20px 20px !important; }
+  .saudvex-public-footer .footer-main { grid-template-columns: 1fr; gap: 30px; }
+  .saudvex-public-footer .footer-sitemap { grid-template-columns: repeat(2, minmax(0,1fr)); row-gap: 28px; }
+  .saudvex-public-footer .footer-bottom { flex-direction: column; gap: 10px; margin-top: 28px; }
+  .saudvex-public-footer .disclaimer { text-align: left; }
+  .gi-theme-toggle { right: 12px !important; bottom: 12px !important; }
+}
+@media (max-width: 380px) {
+  .saudvex-public-footer .footer-sitemap { grid-template-columns: 1fr 1fr; column-gap: 14px; }
+  .saudvex-public-footer .footer-link-group a { font-size: 12px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .saudvex-public-footer .footer-link-group a { transition: none; }
+}
