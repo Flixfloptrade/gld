@@ -2,14 +2,28 @@ const fs = require('node:fs');
 const path = require('node:path');
 const crypto = require('node:crypto');
 
-function createStore(root, products) {
-  const isRender = Boolean(process.env.RENDER || process.env.RENDER_SERVICE_ID);
+function resolveDataDir(root) {
+  // An explicit DATA_DIR always wins (e.g. "./data" or a mounted disk path).
+  if (process.env.DATA_DIR) return path.resolve(root, process.env.DATA_DIR);
 
-  const dataDir = process.env.DATA_DIR
-    ? path.resolve(root, process.env.DATA_DIR)
-    : isRender
-      ? '/var/data'
-      : path.resolve(root, 'data');
+  // On Render, use the persistent disk at /var/data only when it is actually
+  // writable. Free instances have no disk attached, so /var/data cannot be
+  // created — fall back to a writable local directory instead of crashing.
+  if (process.env.RENDER || process.env.RENDER_SERVICE_ID) {
+    try {
+      fs.mkdirSync('/var/data', { recursive: true, mode: 0o700 });
+      fs.accessSync('/var/data', fs.constants.W_OK);
+      return '/var/data';
+    } catch {
+      return path.resolve(root, 'data');
+    }
+  }
+
+  return path.resolve(root, 'data');
+}
+
+function createStore(root, products) {
+  const dataDir = resolveDataDir(root);
 
   const dataFile = path.join(dataDir, 'store.enc');
   const keyFile = path.join(dataDir, '.encryption-key');
